@@ -12,9 +12,7 @@ Il sistema di raccomandazione, prevede tre diverse tipologie:
 
 # Architettura Funzionale
 
-<table align="center"><tr><td align="center" width="9999">
-![general_architecture](uploads/0a7b7e6cd482e14f56e00828b8f3d2df/general_architecture.png)
-</td></tr></table>
+![image](https://user-images.githubusercontent.com/60106640/93325856-3debf980-f818-11ea-952e-03063dd79e89.png)
 
 ## Componenti:
 - **Client**
